@@ -1,10 +1,8 @@
 # Prints employees employed in a specified position.
 #
 
-# Employee List
-file_name = 'it_company.txt'
+file_name = 'it_company.csv'
 
-# Position
 job_title = 'Software Engineer'
 
 counter = 1
